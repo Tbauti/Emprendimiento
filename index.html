@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="bootstrap-5.3.5-dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assent/style.css">
+  <title>INICIO</title>
+</head>
+<body>
+  <nav>
+    <ul class="nav justify-content-center">
+      <li class="nav-item">
+        <a class="nav-link" href="contacto.html">CONTACTO</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="index.html">INICIO</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="ofertas.html">OFERTAS</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="carrito.html"><img src="imagenes/carrito.png" alt="" class="ftcarrito"></a>
+      </li>
+    </ul>
+
+
+	</nav>
+  
+  <main>
+    <div id="carouselExampleIndicators" class="carousel slide">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="imagenes/APASSION BAUTi (9).png" class="d-block w-100" alt="">
+        </div>
+        <div class="carousel-item">
+          <img src="imagenes/APASSION BAUTi (13).png" class="d-block w-100" alt="...">
+        </div>
+        <div class="carousel-item">
+          <img src="imagenes/APASSION BAUTi (7).png" class="d-block w-100" alt="...">
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+      </div>
+
+
+      <div class="tarjetas">
+        <div class="card" style="width: 18rem;">
+            <img src="imagenes/botines/f50blanco.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">ADIDAS F50 BLANCO</h5>
+                <p>$550.000</p>
+                <button onclick="añadirProducto(0)">Añadir</button>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="imagenes/botines/f50lila.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">ADIDAS F50 LILA</h5>
+                <p>$350.000</p>
+                <button onclick="añadirProducto(1)">Añadir</button>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="imagenes/botines/future.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">PUMA FUTURE </h5>
+                <p>$250.000</p>
+                <button onclick="añadirProducto(8)">Añadir</button>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="imagenes/botines/phantonbla.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">NIKE PHANTON B</h5>
+                <p>$600.000</p>
+                <button onclick="añadirProducto(4)">Añadir</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="Imagenes">
+      <div>
+        <img src="imagenes/info/APASSION BAUTi (20).png" alt="">
+      </div>
+      <div>
+        <img src="imagenes/info/APASSION BAUTi (16).png" alt="">
+      </div>
+    </div>
+
+    <div class="Imagenes">
+      <div>
+        <img src="imagenes/info/APASSION BAUTi (10).png" alt="">
+      </div>
+      <div>
+        <img src="imagenes/info/APASSION BAUTi (17).png" alt="">
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="bg-dark text-white text-center p-2" >
+    Finalidad del sitio web: Este sitio web es para un trabajo practico; "mi emprendimiento". 
+  </footer>
+
+	<script src="bootstrap-5.3.5-dist/js/bootstrap.bundle.min.js"> </script>
+  <Script src="carrito.js"></Script>
+
+</body>
+</html>
